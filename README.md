@@ -1,69 +1,23 @@
-# DL- Convolutional Autoencoder for Image Denoising
-
-## AIM
-To develop a convolutional autoencoder for image denoising application.
-
-## Problem Statement and Dataset
-
-
-## DESIGN STEPS
-### STEP 1: 
-
-Write your own steps
-
-### STEP 2: 
-
-
-
-### STEP 3: 
-
-
-
-### STEP 4: 
-
-
-
-### STEP 5: 
-
-
-
-### STEP 6: 
-
-
-
-
-
-## PROGRAM
-
-### Name:
-
-### Register Number:
-
-```python
-# Autoencoder Definition
-class DenoisingAutoencoder(nn.Module):
-    def __init__(self):
-
-
-
-# Initialize model
-
-# Training function
-
-# Visualization function
-
-
-```
-
-### OUTPUT
-
-### Model Summary
-Include your model summary
-
-### Training loss
-
-## Original vs Noisy Vs Reconstructed Image
-Include a few sample images here.
-
-## RESULT
-Include your result here
+Name: Keerthivasan K S
+Reg no: 212224230120
+----------------------------------------------------------------
+        Layer (type)               Output Shape         Param #
+================================================================
+            Conv2d-1           [-1, 32, 14, 14]             320
+              ReLU-2           [-1, 32, 14, 14]               0
+            Conv2d-3             [-1, 64, 7, 7]          18,496
+              ReLU-4             [-1, 64, 7, 7]               0
+   ConvTranspose2d-5           [-1, 32, 14, 14]          18,464
+              ReLU-6           [-1, 32, 14, 14]               0
+   ConvTranspose2d-7            [-1, 1, 28, 28]             289
+           Sigmoid-8            [-1, 1, 28, 28]               0
+================================================================
+Total params: 37,569
+Trainable params: 37,569
+Non-trainable params: 0
+----------------------------------------------------------------
+Input size (MB): 0.00
+Forward/backward pass size (MB): 0.25
+Params size (MB): 0.14
+Estimated Total Size (MB): 0.40
+----------------------------------------------------------------
